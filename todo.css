@@ -1,0 +1,42 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0; /* Removes default browser margins */
+  min-height: 100vh; /* Takes up 100% of the viewport height */
+  display: flex; /* Enables Flexbox */
+  flex-direction: column; /* Stacks heading and grid vertically */
+  /* justify-content: center; Centers content vertically */
+  align-items: center;
+}
+
+#main-heading {
+  /* text-align: center; */ /* You can remove this; Flexbox handles it now */
+  margin-bottom: 20px; /* Adds space between heading and todo list */
+}
+.grid-container {
+  display: grid;
+  grid-template-columns: 200px 150px 100px;
+  column-gap: 50px;
+  row-gap: 10px;
+  margin-top: 10px;
+  align-items: center;
+}
+#todo-input,
+#date-input {
+  font-size: 15px;
+  padding: 10px 10px;
+}
+#add-btn,
+#delete-btn {
+  padding: 15px 0px;
+  border: none;
+  border-radius: 10px;
+  color: white;
+  font-size: 20px;
+  text-transform: capitalize;
+}
+#add-btn {
+  background-color: rgb(10, 92, 10);
+}
+#delete-btn {
+  background-color: rgb(52, 2, 2);
+}
